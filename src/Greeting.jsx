@@ -1,6 +1,6 @@
-function Greeting(){
+function Greeting({ name }) {
     return (
-        <h1>Bonjour a tous!</h1>
+        <h1>Bonjour {name}!</h1>
     )
 }
 export default Greeting
